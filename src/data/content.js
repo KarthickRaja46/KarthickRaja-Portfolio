@@ -164,17 +164,6 @@ export const experience = {
       ],
       stack: ['Power BI', 'SQL', 'CTEs & Window Functions', 'Power Query', 'Python (Pandas)', 'KPI Design'],
     },
-    {
-      id: 'career-break',
-      kind: 'break',
-      period: 'Nov 2025 – Apr 2026',
-      company: 'Career Break',
-      title: 'Final-year studies',
-      points: [
-        'Completed my final year of B.E. Computer Science and Engineering — coursework, project work and final-semester exams — graduating in April 2026.',
-        'Kept building data skills through self-driven projects in SQL, Python and Power BI.',
-      ],
-    },
   ],
 };
 
