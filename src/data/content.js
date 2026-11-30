@@ -44,9 +44,9 @@ export const hero = {
     'ETL Automation & Business Analytics',
   ],
   tagline:
-    'Data Analyst with over a year of experience in **SQL, Python, Power BI, and data modeling**. Cleaned and modeled **500K+ transaction records** in SQL, automated reporting saving **12+ hours weekly**, and built end-to-end analytics pipelines turning business questions into clear decision-ready reports.',
+    'Data Analyst with hands-on experience in **SQL, Python, Power BI, and data modeling**. Cleaned and modeled **500K+ transaction records** in SQL, automated reporting saving **12+ hours weekly**, and built end-to-end analytics pipelines turning business questions into clear decision-ready reports.',
   stats: [
-    { value: 1, suffix: '+ yrs', label: 'Hands-on experience' },
+    { value: 8, label: 'Live analytics projects' },
     { value: 500, suffix: 'K+', label: 'Transaction records modeled' },
     { value: 12, suffix: '+ hrs', label: 'Saved weekly via automation' },
   ],
@@ -72,7 +72,7 @@ export const about = {
   eyebrow: 'About me',
   title: 'A data analyst who turns raw data into *clarity*',
   intro:
-    'Data analyst with over a year of experience in retail and sales data. Cleaned and modeled 500K+ transaction records in SQL and built sales pipeline reporting for a Dubai engineering company. Automated a weekly report that saved 12+ hours and cut reporting delays by 35%. Takes business questions from raw data through SQL and Python analysis to clear reports that managers use for decisions.',
+    'Data analyst with hands-on experience in retail and sales data. Cleaned and modeled 500K+ transaction records in SQL and built Power BI reporting on sales, commercial and operational data. Automated a weekly report that saved 12+ hours and cut reporting delays by 35%. Takes business questions from raw data through SQL and Python analysis to clear reports that managers use for decisions.',
   details: [
     { label: 'Name', value: 'Karthick Raja L' },
     { label: 'Role', value: 'Data Analyst (SQL · Python · Power BI)' },
@@ -99,7 +99,7 @@ export const levelLabels = { 3: 'Advanced', 2: 'Strong', 1: 'Working Knowledge' 
 
 // chart: the decorative mini-visual drawn in each tile ('bars' | 'donut' | 'line' | 'gauge')
 export const stats = [
-  { value: 9, label: 'BI & analytics projects', chart: 'bars' },
+  { value: 8, label: 'Live BI & analytics projects', chart: 'bars' },
   { value: 7, label: 'Certifications & credentials', chart: 'donut' },
   { value: 500, suffix: 'K+', label: 'Transaction records modeled', duration: 2.6, chart: 'line' },
   { value: 12, suffix: '+', label: 'Hours saved weekly', chart: 'gauge' },
@@ -145,7 +145,7 @@ export const experience = {
   eyebrow: 'Experience',
   title: 'Work *history*',
   subtitle:
-    'From commercial BI for a Dubai engineering firm to full-time analytics in Tamil Nadu — a timeline of hands-on impact.',
+    'Full-time analytics at Digisailor, built on a final year of hands-on SQL, Python and Power BI projects.',
   // Newest first. `kind: 'break'` renders as a lighter, secondary timeline entry.
   roles: [
     {
@@ -174,22 +174,6 @@ export const experience = {
         'Completed my final year of B.E. Computer Science and Engineering — coursework, project work and final-semester exams — graduating in April 2026.',
         'Kept building data skills through self-driven projects in SQL, Python and Power BI.',
       ],
-    },
-    {
-      id: 'enjay',
-      period: 'May 2025 – Nov 2025',
-      company: 'Enjay Engineering Services',
-      employment: 'Contract',
-      location: 'Dubai, UAE',
-      mode: 'Remote',
-      title: 'BI Analyst / Power BI Developer',
-      points: [
-        'Built KPI dashboards for the engineering quotation and commercial pipeline, giving leadership visibility into AED 15M+ of active opportunities.',
-        'Designed Star Schema data models with 30+ DAX measures and Row-Level Security for regional sales managers.',
-        'Automated the weekly quotation report in Power Query, saving 12+ hours a week.',
-        'Analysed customer, regional, product and pricing data to surface demand trends and margin leakage.',
-      ],
-      stack: ['Power BI', 'DAX', 'Power Query', 'Star Schema', 'Row-Level Security'],
     },
   ],
 };
@@ -288,21 +272,6 @@ export const projects = {
       height: 811,
       alt: 'UAE Real Estate Analytics Power BI dashboard: commission, properties closed and listings by emirate',
     },
-    {
-      title: 'Steel Quotation & Sales Analytics',
-      category: 'Client Project · Enjay Engineering Services',
-      description:
-        'Commercial sales and pipeline analytics for Enjay Engineering Services (Dubai): automated weekly reporting in Power Query saving 12+ hours, built a star-schema model with 30+ DAX measures, and analyzed quotation aging, win rate, and margins.',
-      tags: ['Power BI', 'DAX', 'SQL', 'Power Query', 'Star Schema', 'RLS'],
-      url: null,
-      github: null,
-      pdf: null,
-      note: 'Client project · dashboard not publicly available',
-      image: '/assets/projects/steel-quotation.webp',
-      width: 1280,
-      height: 730,
-      alt: 'Steel Quotation & Sales Analytics — branded summary card showing AED 15M+ pipeline, 12h+ saved weekly, 5-page report and 30+ DAX measures',
-    },
   ],
   more: {
     eyebrow: 'More work',
@@ -363,7 +332,7 @@ export const skills = {
       title: 'Power BI & Visualization',
       sub: 'Power BI Desktop & Service · DAX · Modeling',
       description:
-        'End-to-end dashboard engineering, semantic model architecture, 30+ complex DAX measures, Power Query (M), Row-Level Security, and automated Gateway refresh.',
+        'End-to-end dashboard engineering, semantic model architecture, complex DAX measures, Power Query (M), Row-Level Security, and automated Gateway refresh.',
       items: [
         'Power BI Desktop & Service',
         'Advanced DAX Measures',
