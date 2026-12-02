@@ -8,8 +8,9 @@
   📍 **Chennai, India** *(Available Immediately)* | 🎓 **B.E. Computer Science and Engineering**
 
   [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://karthickraja.page/)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthick_Raja-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthick-raja-l-7a5b3a26b/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthick_Raja-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthickrajal/)
   [![GitHub](https://img.shields.io/badge/GitHub-KarthickRaja46-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KarthickRaja46)
+  [![Email](https://img.shields.io/badge/Email-karthickraja232205%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karthickraja232205@gmail.com)
   [![Career Email](https://img.shields.io/badge/Career_Email-karthickrajacareer46%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karthickrajacareer46@gmail.com)
 
   ---
@@ -128,9 +129,10 @@ npm run build
 ## 📬 Contact & Connect
 
 - 🌐 **Portfolio Website:** [https://karthickraja.page](https://karthickraja.page)
-- 💼 **LinkedIn:** [Karthick Raja](https://www.linkedin.com/in/karthick-raja-l-7a5b3a26b/)
+- 💼 **LinkedIn:** [Karthick Raja](https://www.linkedin.com/in/karthickrajal/)
 - 🐙 **GitHub:** [KarthickRaja46](https://github.com/KarthickRaja46)
-- 💼 **Email:** [karthickrajacareer46@gmail.com](mailto:karthickrajacareer46@gmail.com)
+- 📧 **Email:** [karthickraja232205@gmail.com](mailto:karthickraja232205@gmail.com)
+- 💼 **Careers email:** [karthickrajacareer46@gmail.com](mailto:karthickrajacareer46@gmail.com)
 - 📱 **Phone (India):** [+91 6383 268445](tel:+916383268445)
 - 📱 **Phone (Dubai / UAE):** [+971 50 256 7444](tel:+971502567444)
 - 💬 **WhatsApp:** [Chat on WhatsApp](https://wa.me/916383268445)
