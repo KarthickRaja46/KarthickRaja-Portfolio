@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'motion/react';
 import { LuArrowDownRight, LuArrowUpRight, LuChartColumn, LuFileText, LuSparkles } from 'react-icons/lu';
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa6';
-import { about, hero, profile } from '../data/content';
+import { hero, profile } from '../data/content';
 import { rich } from '../lib/rich';
 import { useIntroDone } from '../lib/intro';
 import Counter from './ui/Counter';
@@ -19,8 +19,6 @@ const fadeUp = (ready, delay) => ({
   transition: { duration: 1, ease: EASE, delay },
 });
 
-const status = about.details.find((row) => row.label === 'Status')?.value;
-
 export default function Hero() {
   const ready = useIntroDone();
 
@@ -28,13 +26,6 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="container hero__grid">
         <div className="hero__copy">
-          <motion.p className="hero__status" {...fadeUp(ready, 0.1)}>
-            <span className="pulse-dot" aria-hidden="true" />
-            {profile.availability}
-            <span className="hero__status-sep" aria-hidden="true" />
-            {profile.location}
-          </motion.p>
-
           <h1 className="hero__title">
             {[profile.firstName, profile.lastName].map((word, i) => (
               <span className="hero__line" key={word}>
@@ -149,6 +140,10 @@ function RotatingPhrase({ phrases }) {
   );
 }
 
+// Bar heights (as a share of the frame) for the chart behind the portrait; the outer bars
+// stay tall so they show beside the shoulders.
+const BARS = [0.62, 0.48, 0.71, 0.36, 0.28, 0.33, 0.44, 0.66, 0.53, 0.74];
+
 function HeroVisual() {
   const ref = useRef(null);
   const ready = useIntroDone();
@@ -159,8 +154,6 @@ function HeroVisual() {
   const sy = useSpring(py, { stiffness: 80, damping: 18, mass: 0.6 });
   const rotateY = useTransform(sx, [-0.5, 0.5], [-9, 9]);
   const rotateX = useTransform(sy, [-0.5, 0.5], [7, -7]);
-  const glareX = useTransform(sx, [-0.5, 0.5], ['0%', '100%']);
-  const glareY = useTransform(sy, [-0.5, 0.5], ['0%', '100%']);
   const nearX = useTransform(sx, [-0.5, 0.5], [-26, 26]);
   const nearY = useTransform(sy, [-0.5, 0.5], [-18, 18]);
   const farX = useTransform(sx, [-0.5, 0.5], [14, -14]);
@@ -204,20 +197,31 @@ function HeroVisual() {
 
       <motion.div className="glass portrait" style={{ rotateX, rotateY }}>
         <span className="beam" aria-hidden="true" />
-        <div className="portrait__frame">
-          <img src={profile.portrait} alt={profile.portraitAlt} width="800" height="1000" fetchPriority="high" />
-          <motion.span
-            className="portrait__glare"
-            aria-hidden="true"
-            style={{ '--gx': glareX, '--gy': glareY }}
+        {/* Live backdrop: aurora, data grid, a rim of light behind the head and a chart drawing itself. */}
+        <div className="portrait__frame" aria-hidden="true">
+          <span className="portrait__aurora" />
+          <span className="portrait__grid" />
+          <span className="portrait__halo" />
+          <svg className="portrait__spark" viewBox="0 0 100 60" preserveAspectRatio="none">
+            <polyline points="0,50 9,44 18,47 27,34 36,38 45,26 54,30 63,17 72,22 81,11 90,15 100,6" />
+          </svg>
+          <span className="portrait__bars">
+            {BARS.map((h, i) => (
+              <i key={i} style={{ '--h': h, '--d': `${i * -0.37}s` }} />
+            ))}
+          </span>
+        </div>
+        {/* The cut-out sits on a raised layer and rises above the frame's top edge (the "pop-out"). */}
+        <div className="portrait__pop">
+          <img
+            src={profile.portraitCutout}
+            alt={profile.portraitAlt}
+            width="720"
+            height="1101"
+            fetchPriority="high"
+            decoding="async"
           />
         </div>
-        {status && (
-          <p className="portrait__status">
-            <span className="pulse-dot" aria-hidden="true" />
-            {status}
-          </p>
-        )}
       </motion.div>
 
       <motion.a href="#projects" className="seal" aria-label="View selected projects" style={{ x: farX, y: farY }} {...pop(1.1)}>

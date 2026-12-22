@@ -1,7 +1,7 @@
 /*
  * Light / dark theme. The initial theme is applied before first paint by the
- * inline script in index.html (saved choice, else the system preference);
- * these helpers keep it in sync afterwards.
+ * inline script in index.html (the visitor's saved choice, else light — the
+ * system preference is deliberately ignored); these helpers keep it in sync.
  */
 export const THEME_KEY = 'kr-theme';
 const THEME_COLORS = { dark: '#05060a', light: '#f3f4f9' };
@@ -22,13 +22,5 @@ export function saveTheme(theme) {
     localStorage.setItem(THEME_KEY, theme);
   } catch {
     // Storage can be unavailable (private mode); the theme still applies for this visit.
-  }
-}
-
-export function hasSavedTheme() {
-  try {
-    return Boolean(localStorage.getItem(THEME_KEY));
-  } catch {
-    return false;
   }
 }

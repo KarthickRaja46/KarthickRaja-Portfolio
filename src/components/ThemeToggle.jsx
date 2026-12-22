@@ -1,26 +1,13 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { flushSync } from 'react-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { LuMoon, LuSun } from 'react-icons/lu';
-import { applyTheme, getTheme, hasSavedTheme, saveTheme } from '../lib/theme';
+import { applyTheme, getTheme, saveTheme } from '../lib/theme';
 import './ThemeToggle.css';
 
 export default function ThemeToggle() {
   const [theme, setTheme] = useState(getTheme);
   const reduceMotion = useReducedMotion();
-
-  // Follow the system setting until the visitor picks a theme themselves.
-  useEffect(() => {
-    const media = window.matchMedia('(prefers-color-scheme: light)');
-    const onChange = (e) => {
-      if (hasSavedTheme()) return;
-      const next = e.matches ? 'light' : 'dark';
-      applyTheme(next);
-      setTheme(next);
-    };
-    media.addEventListener('change', onChange);
-    return () => media.removeEventListener('change', onChange);
-  }, []);
 
   function toggle(event) {
     const next = theme === 'dark' ? 'light' : 'dark';

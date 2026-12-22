@@ -35,11 +35,13 @@ export const profile = {
       fileName: 'Karthick_Raja_Data_Analyst_Resume.pdf',
     },
     {
-      label: 'BI Analyst CV',
-      href: '/assets/KARTHICK_RAJA_BI_Analyst_Resume.pdf',
-      fileName: 'Karthick_Raja_BI_Analyst_Resume.pdf',
+      label: 'Business Analyst CV',
+      href: '/assets/KARTHICK_RAJA_Business_Analyst_Resume.pdf',
+      fileName: 'Karthick_Raja_Business_Analyst_Resume.pdf',
     },
   ],
   portrait: '/assets/karthick-raja-portfolio.webp',
+  // Same photo with the studio backdrop removed (transparent), drawn over the hero's live backdrop.
+  portraitCutout: '/assets/karthick-raja-cutout.webp',
   portraitAlt: 'Portrait of Karthick Raja, Data Analyst (SQL · Python · Power BI)',
 };

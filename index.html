@@ -21,8 +21,8 @@
     <meta name="keywords" content="Karthick Raja, Karthick Raja L, Karthick Raja Data Analyst, Karthick Raja Portfolio, Data Analyst Portfolio, SQL Python Power BI, Karthick Raja Chennai, Business Intelligence Analyst, karthickraja.page">
     <meta name="author" content="Karthick Raja L">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="theme-color" content="#05060a">
-    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#f3f4f9">
+    <meta name="color-scheme" content="light dark">
 
     <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
     <meta property="og:type" content="website">
@@ -46,14 +46,14 @@
     <meta name="twitter:url" content="https://karthickraja.page/">
     <meta name="twitter:image" content="https://karthickraja.page/assets/og-card.jpg?v=3">
 
-    <!-- Apply the saved (or system) theme before first paint to avoid a flash. -->
+    <!-- Apply the theme before first paint to avoid a flash: the visitor's saved choice,
+         otherwise light (first visits always open in light, whatever the system setting). -->
     <script>
         (function () {
-            var theme = 'dark';
+            var theme = 'light';
             try {
                 var saved = localStorage.getItem('kr-theme');
-                theme = saved === 'light' || saved === 'dark' ? saved
-                    : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                if (saved === 'light' || saved === 'dark') theme = saved;
             } catch (e) { }
             var root = document.documentElement;
             root.setAttribute('data-theme', theme);
@@ -74,7 +74,7 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-    <link rel="preload" as="image" href="/assets/karthick-raja-portfolio.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="/assets/karthick-raja-cutout.webp" fetchpriority="high">
 
     <!-- Schema.org JSON-LD Structured Data Graph for Rich Snippets -->
     <script type="application/ld+json">
